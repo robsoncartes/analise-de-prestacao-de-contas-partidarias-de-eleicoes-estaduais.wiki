@@ -8,7 +8,7 @@
 **Duração:** Três dias\
 **Pontos Planejados:** 10\
 **Pontos Adicionados:** 0\
-**Pontos Totais:** 10\
+**Pontos Totais:** 10
 
 ### SPRINT 2
 
@@ -18,7 +18,7 @@
 **Duração:** Uma semana\
 **Pontos Planejados:** 10\
 **Pontos Adicionados:** 0\
-**Pontos Totais:** 10\
+**Pontos Totais:** 10
 
 ### SPRINT 3
 
@@ -28,7 +28,7 @@
 **Duração:** Uma semana\
 **Pontos Planejados:** 10\
 **Pontos Adicionados:** 0\
-**Pontos Totais:** 10\
+**Pontos Totais:** 10
 
 ### SPRINT 4
 
@@ -38,7 +38,7 @@
 **Duração:** Duas semanas\
 **Pontos Planejados:** 10\
 **Pontos Adicionados:** 0\
-**Pontos Totais:** 10\
+**Pontos Totais:** 10
 
 ### SPRINT 5
 
@@ -48,4 +48,4 @@
 **Duração:** Duas semanas\
 **Pontos Planejados:** 10\
 **Pontos Adicionados:** 0\
-**Pontos Totais:** 10\
+**Pontos Totais:** 10
